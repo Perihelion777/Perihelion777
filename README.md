@@ -7,9 +7,9 @@
 
 <div align="center">
 
-# Heya! 👋 I'm Clarence! :3
+# Heya! I'm Clarence! :3
 
-### 💻 IT Student | Aspiring Developer
+### IT Student | Aspiring Developer
 
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Welcome+to+my+GitHub!;Curious+Software+Developer;There+is+no+antimemetics+division" />
@@ -18,7 +18,7 @@
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
 -  I'm an IT student at NU Clark.
 -  Currently learning intermediate programming.
@@ -26,7 +26,7 @@
 -  Exploring the world of technology one lesson at a time.
 -  Fun fact: I like pizza!
 
-## 🛠️ Technologies I'm Learning
+## Technologies I'm Learning
 
 <div align="center">
 
@@ -34,7 +34,7 @@
 
 </div>
 
-## 🌐 Lab Tasks and Shenanigans
+## Lab Tasks and Shenanigans
 
 [Lab Task 2:](https://github.com/Perihelion777/Perihelion777/blob/main/Lab%20Task%20Shenanigans/Lab%20Task%202.pdf)
 
@@ -44,6 +44,6 @@
 
 ### "Success may not come with rushing speed, but we shall return again and again."
 
-⭐ Thank ya for visitin' my profile!
+Thank ya for visitin' my profile!
 
 </div>
